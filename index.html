@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Family Tree</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="topbar">
+
+<div class="logo">
+
+🌳 FAMILY TREE
+
+</div>
+
+<div class="toolbar">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Member">
+
+<button id="searchBtn">
+
+Search
+
+</button>
+
+<button id="expandAll">
+
+Expand All
+
+</button>
+
+<button id="collapseAll">
+
+Collapse All
+
+</button>
+
+<button id="zoomIn">
+
++
+
+</button>
+
+<button id="zoomOut">
+
+-
+
+</button>
+
+<button id="resetZoom">
+
+100%
+
+</button>
+
+<button id="fullscreen">
+
+Fullscreen
+
+</button>
+
+<button id="exportJSON">
+
+Export JSON
+
+</button>
+
+<button id="printTree">
+
+Print
+
+</button>
+
+<button id="downloadPNG">
+
+PNG
+
+</button>
+
+</div>
+
+</div>
+
+<div id="loading">
+
+<div class="loader"></div>
+
+<h2>
+
+Loading Family Tree...
+
+</h2>
+
+</div>
+
+<div id="treeWrapper">
+
+<div id="tree">
+
+</div>
+
+</div>
+
+<div
+id="memberPopup"
+class="popup">
+
+<div class="popup-content">
+
+<span
+id="closePopup">
+
+×
+
+</span>
+
+<div class="popup-photo">
+
+<img
+id="popupImage"
+src=""
+alt="">
+
+</div>
+
+<h2 id="popupName">
+
+</h2>
+
+<h4 id="popupGender">
+
+</h4>
+
+<p id="popupDetails">
+
+</p>
+
+<div class="popup-buttons">
+
+<button
+id="playVoice">
+
+Play Voice
+
+</button>
+
+<button
+id="closeInfo">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="contextMenu">
+
+<ul>
+
+<li id="showInfo">
+
+View Details
+
+</li>
+
+<li id="editMemberMenu">
+
+Edit Member
+
+</li>
+
+<li id="addChildMenu">
+
+Add Child
+
+</li>
+
+<li id="addSpouseMenu">
+
+Add Spouse
+
+</li>
+
+<li id="deleteMemberMenu">
+
+Delete Member
+
+</li>
+
+<li id="playAudio">
+
+Play Voice
+
+</li>
+
+<li id="expandNode">
+
+Expand Node
+
+</li>
+
+<li id="collapseNode">
+
+Collapse Node
+
+</li>
+
+<li id="exportNode">
+
+Export JSON
+
+</li>
+
+</ul>
+
+</div>
+
+<footer>
+
+<div class="footer">
+
+Family Tree System
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

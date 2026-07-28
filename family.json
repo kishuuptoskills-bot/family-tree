@@ -1,0 +1,402 @@
+{
+"id": 1,
+"name": "Dasari Ramayya",
+"gender": "male",
+"photo": "images/ramayya.jpg",
+"voice": "voice/ramayya.mp3",
+"expanded": true,
+
+"spouse": {
+"id": 2,
+"name": "Seethamma",
+"gender": "female",
+"photo": "images/seethamma.jpg",
+"voice": "voice/seethamma.mp3"
+},
+
+"children": [
+
+
+{
+  "id": 3,
+  "name": "Dasari Appayya",
+  "gender": "male",
+  "photo": "images/appayya.jpg",
+  "voice": "voice/appayya.mp3",
+  "expanded": true,
+
+  "spouse": {
+    "id": 4,
+    "name": "Erakamma",
+    "gender": "female",
+    "photo": "images/erakamma.jpg",
+    "voice": "voice/erakamma.mp3"
+  },
+
+  "children": [
+
+    {
+      "id": 5,
+      "name": "Nageswara Rao",
+      "gender": "male",
+      "photo": "images/mavayya.JPG",
+      "voice": "voice/nageswara.mp3",
+
+      "spouse": {
+        "id": 6,
+        "name": "LAKSHMI",
+        "gender": "female",
+        "photo": "images/person.png",
+        "voice": "voice/person.mp3"
+      },
+
+      "children": [
+        {
+          "id": 7,
+          "name": "Suseela",
+          "gender": "female",
+          "photo": "images/suseela.jpg",
+          "voice": "voice/suseela.mp3"
+        },
+        {
+          "id": 8,
+          "name": "Madavi",
+          "gender": "female",
+          "photo": "images/madavi.jpg",
+          "voice": "voice/madavi.mp3"
+        },
+        {
+          "id": 9,
+          "name": "Tejaswari",
+          "gender": "female",
+          "photo": "images/tejaswari.jpg",
+          "voice": "voice/tejaswari.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 10,
+      "name": "Neelamma",
+      "gender": "female",
+      "photo": "images/neelamma.jpg",
+      "voice": "voice/neelamma.mp3",
+
+      "spouse": {
+        "id": 11,
+        "name": "Vattikala Ramulu",
+        "gender": "male",
+        "photo": "images/ramulu.jpg",
+        "voice": "voice/ramulu.mp3"
+      },
+
+      "children": [
+        {
+          "id": 12,
+          "name": "Sanyasi Rao",
+          "gender": "male",
+          "photo": "images/sanyasi.jpg",
+          "voice": "voice/sanyasi.mp3"
+        },
+        {
+          "id": 13,
+          "name": "Durga Rao",
+          "gender": "male",
+          "photo": "images/durgarao.jpg",
+          "voice": "voice/durgarao.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 14,
+      "name": "Ravanamma",
+      "gender": "female",
+      "photo": "images/ravanamma.jpg",
+      "voice": "voice/ravanamma.mp3",
+
+      "spouse": {
+        "id": 15,
+        "name": "Lodagana Appanna",
+        "gender": "male",
+        "photo": "images/appanna.jpg",
+        "voice": "voice/appanna.mp3"
+      },
+
+      "children": [
+        {
+          "id": 16,
+          "name": "Indira",
+          "gender": "female",
+          "photo": "images/indira.jpg",
+          "voice": "voice/indira.mp3"
+        },
+        {
+          "id": 17,
+          "name": "Devakar",
+          "gender": "male",
+          "photo": "images/devakar.jpg",
+          "voice": "voice/devakar.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 18,
+      "name": "Gangamma",
+      "gender": "female",
+      "photo": "images/gangamma.jpg",
+      "voice": "voice/gangamma.mp3",
+
+      "spouse": {
+        "id": 19,
+        "name": "Mugada Gowrisu",
+        "gender": "male",
+        "photo": "images/gowrisu.jpg",
+        "voice": "voice/gowrisu.mp3"
+      },
+
+      "children": [
+        {
+          "id": 20,
+          "name": "Santhu",
+          "gender": "male",
+          "photo": "images/santhu.jpg",
+          "voice": "voice/santhu.mp3"
+        },
+        {
+          "id": 21,
+          "name": "Govinda",
+          "gender": "female",
+          "photo": "images/govinda.jpg",
+          "voice": "voice/govinda.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 22,
+      "name": "Saraswathi",
+      "gender": "female",
+      "photo": "images/saraswathi.jpg",
+      "voice": "voice/saraswathi.mp3",
+
+      "spouse": {
+        "id": 23,
+        "name": "SIMHACHALAM",
+        "gender": "male",
+        "photo": "images/person.png",
+        
+        "voice": "voice/person.mp3"
+      },
+
+      "children": [
+       
+        {
+          "id": 24,
+          "name": "Dhana Lakshmi",
+          "gender": "female",
+          "photo": "images/dhanalakshmi.jpg",
+          "voice": "voice/dhanalakshmi.mp3"
+        },
+         {
+          "id": 25,
+          "name": "Kishore",
+          "gender": "male",
+          "photo": "images/kishore.jpg",
+          "voice": "voice/kishore.mp3"
+        },
+        {
+          "id": 26,
+          "name": "Muthyavathi",
+          "gender": "female",
+          "photo": "images/muthyavathi.jpg",
+          "voice": "voice/muthyavathi.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 27,
+      "name": "Ramana",
+      "gender": "male",
+      "photo": "images/ramana.jpg",
+      "voice": "voice/ramana.mp3",
+
+      "spouse": {
+        "id": 28,
+        "name": "Chukkamma",
+        "gender": "female",
+        "photo": "images/chukkamma.jpg",
+        "voice": "voice/chukkamma.mp3"
+      },
+
+      "children": [
+        {
+          "id": 29,
+          "name": "Anuradha",
+          "gender": "female",
+          "photo": "images/anuradha.jpg",
+          "voice": "voice/anuradha.mp3"
+        },
+        {
+          "id": 30,
+          "name": "Vamsi Krishna",
+          "gender": "male",
+          "photo": "images/vamsi.jpg",
+          "voice": "voice/vamsi.mp3"
+        }
+      ]
+    },
+
+    {
+      "id": 31,
+      "name": "Ramu",
+      "gender": "male",
+      "photo": "images/ramu.jpg",
+      "voice": "voice/ramu.mp3",
+
+      "spouse": {
+        "id": 32,
+        "name": "Chinnamadu",
+        "gender": "female",
+        "photo": "images/chinnamadu.jpg",
+        "voice": "voice/chinnamadu.mp3"
+      },
+
+      "children": [
+        {
+          "id": 33,
+          "name": "Bhanu Prakash",
+          "gender": "male",
+          "photo": "images/bhanuprakash.jpg",
+          "voice": "voice/bhanuprakash.mp3"
+        },
+        {
+          "id": 34,
+          "name": "Chinna Rao",
+          "gender": "male",
+          "photo": "images/chinnarao.jpg",
+          "voice": "voice/chinnarao.mp3"
+        }
+      ]
+    }
+  ]
+},
+
+{
+  "id": 35,
+  "name": "Ramulamma",
+  "gender": "female",
+  "photo": "images/ramulamma.jpg",
+  "voice": "voice/ramulamma.mp3",
+
+  "spouse": {
+    "id": 36,
+    "name": "Ramulu",
+    "gender": "male",
+    "photo": "images/ramulu2.jpg",
+    "voice": "voice/ramulu2.mp3"
+  },
+
+  "children": [
+    {
+      "id": 37,
+      "name": "Ramulamma's Child 1",
+      "gender": "female",
+      "photo": "images/person.png",
+      "voice": "voice/person.mp3",
+      "spouse": {
+        "id": 5,
+        "name": "Nageswara Rao",
+        "gender": "male",
+        "photo": "images/nageswara.jpg",
+        "voice": "voice/nageswara.mp3"
+      }
+    },
+    {
+      "id": 38,
+      "name": "Ramulamma's Child 2",
+      "gender": "male",
+      "photo": "images/person.png",
+      "voice": "voice/person.mp3",
+      "spouse": {
+        "id": 22,
+        "name": "Saraswathi",
+        "gender": "female",
+        "photo": "images/saraswathi.jpg",
+        "voice": "voice/saraswathi.mp3"
+      }
+    }
+  ]
+},
+
+{
+  "id": 39,
+  "name": "Pentamma",
+  "gender": "female",
+  "photo": "images/pentamma.jpg",
+  "voice": "voice/pentamma.mp3",
+
+  "spouse": {
+    "id": 40,
+    "name": "Lodaga Chinnappayya",
+    "gender": "male",
+    "photo": "images/chinnappayya.jpg",
+    "voice": "voice/chinnappayya.mp3"
+  },
+
+  "children": [
+    {
+      "id": 28,
+      "name": "Chukkamma",
+      "gender": "female",
+      "photo": "images/chukkamma.jpg",
+      "voice": "voice/chukkamma.mp3",
+
+      "spouse": {
+        "id": 27,
+        "name": "Ramana",
+        "gender": "male",
+        "photo": "images/ramana.jpg",
+        "voice": "voice/ramana.mp3"
+      },
+
+      "children": [
+        {
+          "id": 29,
+          "name": "Anuradha",
+          "gender": "female",
+          "photo": "images/anuradha.jpg",
+          "voice": "voice/anuradha.mp3"
+        },
+        {
+          "id": 30,
+          "name": "Vamsi Krishna",
+          "gender": "male",
+          "photo": "images/vamsi.jpg",
+          "voice": "voice/vamsi.mp3"
+        }
+      ]
+    }
+  ]
+},
+
+{
+  "id": 41,
+  "name": "Bodiyya",
+  "gender": "male",
+  "photo": "images/bodiyya.jpg",
+  "voice": "voice/bodiyya.mp3",
+  "spouse": {
+        "id": 42,
+        "name": "LASHUMAMMA",
+        "gender": "FEMALE",
+        "photo": "images/lashumamma.jpg",
+        "voice": "voice/lashumamma.mp3"
+      }
+}
+
+
+]
+}
