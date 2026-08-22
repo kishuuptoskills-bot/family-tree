@@ -159,7 +159,19 @@ function createCard(person){
 
     `
 
-    <img src="${person.photo}" alt="">
+   <img
+    src="${person.photo || 'images/person.png'}"
+    alt="${person.name}"
+    style="
+        width:100px;
+        height:100px;
+        object-fit:cover;
+        border-radius:50%;
+        display:block;
+        margin:0 auto 10px;
+    "
+    onerror="this.onerror=null; this.src='images/person.png';"
+>
 
 
 
